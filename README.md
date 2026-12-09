@@ -1,3 +1,5 @@
+This is a copy of [AsahiLinux/vdmtool](https://github.com/AsahiLinux/vdmtool), itself based on [graycatlabs/usb-c-arduino](https://github.com/graycatlabs/usb-c-arduino); all credit belongs to those authors.
+
 # Introduction
 
 This is a simple tool for sending and receiving USB-PD VDM messages using a FUSB302, based on [usb-c-arduino](https://github.com/graycatlabs/usb-c-arduino).
